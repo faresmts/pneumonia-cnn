@@ -1,0 +1,9 @@
+tensorflow
+gradio
+shap
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+pillow
+ipykernel
